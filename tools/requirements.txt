@@ -16,5 +16,7 @@
 # Pinned because key_probe.py reaches past the public API into wyzeapy
 # internals (BaseService._get_device_info, _get_lock_info, utils.wyze_decrypt_cbc)
 # and hand-rolls the /openapi/lock/v1/ble/token call -- all free to move between
-# releases. Matches ha-wyzeapi's own manifest pin of wyzeapy>=0.6.1,<0.7.
-wyzeapy==0.6.1
+# releases. 0.9.3 is the floor of ha-wyzeapi's current manifest range
+# (wyzeapy>=0.9.3,<0.10.0); every internal used here was checked to be unchanged
+# from 0.6.1.
+wyzeapy==0.9.3

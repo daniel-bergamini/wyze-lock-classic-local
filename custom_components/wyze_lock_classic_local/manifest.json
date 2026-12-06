@@ -19,7 +19,7 @@
   "iot_class": "local_polling",
   "issue_tracker": "https://github.com/daniel-bergamini/wyze-lock-classic-local/issues",
   "requirements": [
-    "wyzeapy>=0.6.1,<0.7"
+    "wyzeapy>=0.6.1,<0.10"
   ],
-  "version": "0.6.0"
+  "version": "0.6.1"
 }
